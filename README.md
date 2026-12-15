@@ -108,6 +108,20 @@ class Zarifa:
 
 ---
 
+### ☄ Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/zariHub-7/zariHub-7/output/snake.svg" alt="Purple Contribution Snake" />
+
+<br>
+
+<i>Even my contributions have a side quest.</i>
+
+</div>
+
+---
+
 
 
 
