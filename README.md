@@ -33,3 +33,33 @@ class Zarifa:
 
 ---
 
+
+### ⚡ Technical Arsenal
+
+<div align="center">
+
+<h4>Programming Languages</h4>
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,dart,php&theme=dark" />
+
+<h4>Frameworks & Web Technologies</h4>
+
+<img src="https://skillicons.dev/icons?i=flutter,html,css&theme=dark" />
+
+<h4>Databases</h4>
+
+<img src="https://skillicons.dev/icons?i=mysql,firebase&theme=dark" />
+
+<h4>Development Tools & Environments</h4>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux,androidstudio&theme=dark" />
+
+<br><br>
+
+<i>Collecting technologies like they're Pokémon.</i>
+
+</div>
+
+---
+
+
