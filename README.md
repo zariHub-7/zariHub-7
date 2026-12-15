@@ -63,3 +63,51 @@ class Zarifa:
 ---
 
 
+### ✦ Featured Projects
+
+<div align="center">
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **SideQuest** | Putting an end to an indecisive generation through collaborative hangout planning. | Flutter, Dart |
+| **Adaptive Scheduler** | Intelligent workload analysis and adaptive CPU scheduling. | Operating Systems |
+| **MIPS Processor** | Designing and implementing a MIPS processor architecture. | Verilog |
+| **RouteMate** | A database-driven ride-sharing management platform. | PHP, MySQL |
+| **HaatBodol** | A peer-to-peer marketplace featuring intelligent resale pricing, automated price reductions and bargaining. | Java, Spring Boot, Next.js, MySQL |
+
+<br>
+
+<img src="https://img.shields.io/badge/Ideas-Plenty-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Bugs-Under_Investigation-30145E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Curiosity-Unlimited-9333EA?style=for-the-badge" />
+<img src="https://skillicons.dev/icons?i=flutter,spring,react,nextjs,html,css&theme=dark" />
+
+
+</div>
+
+---
+
+
+### ◈ GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=zariHub-7&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=8B5CF6&text_color=E9D5FF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zariHub-7&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E9D5FF" />
+
+<br><br>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=zariHub-7&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=C084FC&currStreakLabel=C084FC" />
+
+<br><br>
+
+<i>One commit closer to figuring it all out.</i>
+
+</div>
+
+---
+
+
+
+
