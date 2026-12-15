@@ -124,4 +124,20 @@ class Zarifa:
 
 
 
+<div align="center">
+
+### End of file. Not end of curiosity.
+
+<i>Still compiling a better version of myself.</i>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/STATUS-UNDER_DEVELOPMENT-7C3AED?style=for-the-badge&labelColor=1A102B" />
+
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:7C3AED&height=130&section=footer" />
+
+</div>
+
 
